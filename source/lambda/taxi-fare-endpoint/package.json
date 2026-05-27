@@ -14,7 +14,7 @@
   },
   "devDependencies": {
     "chai": "4.3.4",
-    "jest": "^26.4.2"
+    "jest": "^30.4.2"
   },
   "jest": {
     "testEnvironment": "node",
